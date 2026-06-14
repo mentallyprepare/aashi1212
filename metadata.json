@@ -1,0 +1,6 @@
+{
+  "name": "Mentally Prepare",
+  "description": "An anonymous 21-day emotional journaling and peer-matching application styled in a beautiful, calm Cosmic Slate visual theme.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Styled Crescent Moon centered inside the safe zone -->
+    <path
+        android:fillColor="#C9A96E"
+        android:pathData="M54,34 C42.95,34 34,42.95 34,54 C34,65.05 42.95,74 54,74 C59.8,74 65.05,71.55 68.7,67.65 C55.3,64.4 47.95,50.7 54.8,38.1 C54.55,38.05 54.28,34 54,34 Z" />
+
+    <!-- Tiny Star 1 -->
+    <path
+        android:fillColor="#C98AA6"
+        android:pathData="M 68,34 L 70,36 L 68,38 L 66,36 Z" />
+
+    <!-- Tiny Star 2 -->
+    <path
+        android:fillColor="#C98AA6"
+        android:pathData="M 72,48 L 73,49 L 72,50 L 71,49 Z" />
+
+    <!-- Tiny Star 3 -->
+    <path
+        android:fillColor="#C98AA6"
+        android:pathData="M 38,44 L 39,45 L 38,46 L 37,45 Z" />
+</vector>
